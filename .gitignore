@@ -1,0 +1,16 @@
+# Generated native messaging host manifest (contains user-specific paths)
+host/com.favoritestochrome.reader.json
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Release artifacts are committed intentionally; keep this entry commented
+# out if you want them tracked. Uncomment to ignore:
+# release/
